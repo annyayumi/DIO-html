@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML</title>
+  </head>
+  <body style="margin: 50px; background-color: rgb(255, 255, 255)">
+    <h1 id="inicio" style="display: flex; justify-content: center">
+      Do primeiro computador ao HTML
+    </h1>
+    <img
+      src="inicial.png"
+      alt="ilustração de um homem mexendo em um computador antigo"
+      style="width: 100%; max-width: 600px; display: block; margin: 20px auto"
+    />
+    <p>
+      Se você já usou um celular, acessou um site ou abriu um aplicativo, já
+      está em contato com diversas tecnologias que evoluíram ao longo de
+      décadas. Mas como tudo isso começou? E como funciona por trás das telas?
+    </p>
+    <p>
+      Aqui, você vai entender o básico, desde os primeiros computadores até como
+      uma página web é construída.
+    </p>
+    <ul>
+      <li><a href="#historia">Os primeiros computadores</a></li>
+      <li><a href="#internet">Como surgiu a internet?</a></li>
+      <li><a href="#client-server">Client x Server</a></li>
+      <li><a href="#linguagens">Linguagens de programação</a></li>
+      <li><a href="#html">O que é HTML?</a></li>
+      <li><a href="#vscode">VSCode</a></li>
+      <li><a href="#conclusao">Conclusão</a></li>
+    </ul>
+
+    <hr />
+
+    <h1 id="historia">Como surgiram os primeiros computadores?</h1>
+    <p>
+      Antes dos computadores modernos, os cálculos eram feitos manualmente ou
+      com máquinas mecânicas. Com o avanço da tecnologia e principalmente
+      durante a <strong>Segunda Guerra Mundial</strong>, surgiu a necessidade de
+      máquinas mais rápidas e precisas.
+    </p>
+    <p>
+      Os primeiros computadores eram enormes, ocupavam salas inteiras e tinham
+      capacidade muito limitada comparada aos dispositivos atuais. Eles
+      funcionavam com válvulas eletrônicas e eram usados principalmente para
+      cálculos militares e científicos.
+    </p>
+    <p>
+      Podemos imaginar esses primeiros computadores como
+      <i>“cérebros gigantes”</i>, extremamente poderosos para a época, mas pouco
+      acessíveis e nada práticos. Com o tempo, eles evoluíram, ficaram menores,
+      mais rápidos e acessíveis — até chegarmos aos notebooks, smartphones e
+      tablets que usamos hoje.
+    </p>
+
+    <hr />
+
+    <h1 id="internet">Como surgiu a internet?</h1>
+    <p>
+      A internet surgiu como um projeto militar nos Estados Unidos, com o
+      objetivo de permitir a comunicação entre computadores mesmo em caso de
+      falhas ou ataques. Com o tempo, essa rede se expandiu e passou a conectar
+      universidades, empresas e, eventualmente, o mundo inteiro.
+    </p>
+    <p>
+      Hoje, a internet pode ser entendida como uma grande rede de computadores
+      conectados entre si, permitindo a troca de informações em tempo real. Uma
+      boa analogia é pensar na internet como uma enorme “teia de estradas
+      digitais”, onde os dados trafegam de um ponto a outro.
+    </p>
+
+    <hr />
+
+    <h1 id="client-server">
+      Client x Server: como a internet funciona na prática
+    </h1>
+    <p>
+      Quando você acessa um site, existe uma comunicação acontecendo por trás:
+    </p>
+    <p>
+      <strong><mark>Client (Cliente):</mark></strong> é o dispositivo que você
+      usa (computador, celular, tablet). Ele consome a informação.
+    </p>
+    <p>
+      <strong><mark>Server (Servidor):</mark></strong> é onde as informações
+      estão armazenadas e de onde elas são enviadas.
+    </p>
+    <br />
+    <p><strong>Funciona assim:</strong></p>
+    <p>
+      Você (cliente) faz um pedido → o servidor responde enviando os arquivos.
+    </p>
+    <p><strong>Esses arquivos podem ser:</strong></p>
+    <ul>
+      <li>HTML (estrutura da página)</li>
+      <li>CSS (estilo)</li>
+      <li>JavaScript (interações)</li>
+      <li>Imagens, vídeos, etc.</li>
+    </ul>
+    <p><strong>Importante entender:</strong></p>
+    <ul>
+      <li>
+        O Client precisa se preocupar com: responsividade, compatibilidade entre
+        navegadores e padrões definidos pelo W3C.
+      </li>
+    </ul>
+    <br />
+    <p><strong>O Server:</strong></p>
+    <ul>
+      <li>Armazena e envia dados</li>
+      <li>Pode estar em uma rede local (intranet) ou na internet</li>
+      <li>Tipos de servidores:</li>
+    </ul>
+    <p><strong>Tipos de servidores:</strong></p>
+    <ul>
+      <li>Proxy: controla acesso a sites</li>
+      <li>Firewall: protege contra acessos externos</li>
+      <li>Web Server: entrega páginas web</li>
+      <li>Database Server: armazena dados</li>
+      <li>Email Server: gerencia emails</li>
+    </ul>
+    <p><strong>Além disso:</strong></p>
+    <ul>
+      <li>DNS transforma nomes de sites em endereços IP</li>
+      <li>Hospedagem é o processo de colocar um site no ar</li>
+    </ul>
+
+    <hr />
+
+    <h1 id="linguagens">Linguagens de programação</h1>
+    <p>
+      As linguagens de programação são formas de dar instruções para o
+      computador. Cada linguagem tem um papel diferente. No contexto web, as
+      principais são:
+    </p>
+    <ul>
+      <li>HTML → estrutura da página</li>
+      <li>CSS → estilo</li>
+      <li>JavaScript → comportamento</li>
+    </ul>
+    <p>Uma analogia simples:</p>
+    <ul>
+      <li>HTML é o esqueleto</li>
+      <li>CSS é a roupa</li>
+      <li>JavaScript é o movimento</li>
+    </ul>
+
+    <hr />
+
+    <h1 id="html">O que é HTML</h1>
+    <p>
+      O <u>HTML (HyperText Markup Language)</u> é a linguagem usada para criar
+      páginas web. Ele funciona através de tags, que são como blocos que
+      organizam o conteúdo.
+    </p>
+    <p><strong>Estrutura básica:</strong></p>
+    <pre>
+        &lt;!DOCTYPE html&gt;
+        &lt;html lang="pt-br"&gt;
+        &lt;head&gt;
+            &lt;meta charset="UTF-8"&gt;
+            &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+            &lt;title&gt;Título da Página&lt;/title&gt;
+        &lt;/head&gt;
+        &lt;body&gt;
+            Conteúdo da página
+        &lt;/body&gt;
+        &lt;/html&gt;
+    </pre>
+    <ul>
+      <li>&lt;head&gt;: informações que não aparecem diretamente na página</li>
+      <li>&lt;title&gt;: nome da aba do navegador</li>
+      <li>&lt;body&gt;: tudo que o usuário vê</li>
+    </ul>
+    <p><i>* Por convenção, o arquivo principal se chama index.html.</i></p>
+
+    <hr />
+
+    <h1 id="vscode">VSCode: ferramenta para programar</h1>
+    <p>
+      O Visual Studio Code (VSCode) é um editor de código muito utilizado. Ele
+      ajuda a escrever código com mais facilidade e organização.
+    </p>
+    <p>
+      Um recurso importante é a extensão <strong>Emmet</strong>, que acelera a
+      escrita. Por exemplo: digitar html:5 gera toda a estrutura básica
+      automaticamente
+    </p>
+    <h2>Principais tags do HTML e atributos</h2>
+    <h3>Tags importantes:</h3>
+    <ul>
+      <li>&lt;head&gt; → configurações da página</li>
+      <li>&lt;title&gt; → título da aba</li>
+      <li>&lt;body&gt; → conteúdo visível</li>
+    </ul>
+    <h3>Tags sem fechamento:</h3>
+    <ul>
+      <li>&lt;br&gt; → quebra de linha</li>
+      <li>&lt;hr&gt; → linha horizontal</li>
+      <li>&lt;img&gt; → imagem</li>
+      <li>&lt;input&gt; → campo de entrada</li>
+    </ul>
+    <h3>Atributos (propriedades das tags):</h3>
+    <ul>
+      <li>id → identificador único</li>
+      <li>class → usado para estilos</li>
+      <li>style → estilo direto (inline)</li>
+      <li>type → define tipo (ex: input)</li>
+      <li>src → caminho de imagem</li>
+      <li>width → tamanho</li>
+    </ul>
+    <h3>Tags de texto (tipografia)</h3>
+    <p>Essas tags ajudam a estruturar o conteúdo:</p>
+    <ul>
+      <li>&lt;h1&gt; a &lt;h6&gt; → títulos (do maior ao menor)</li>
+      <li>&lt;p&gt; → parágrafo</li>
+      <li>&lt;blockquote&gt; → citação</li>
+      <li>&lt;i&gt; → itálico</li>
+      <li>&lt;strong&gt; → negrito</li>
+      <li>&lt;u&gt; → sublinhado</li>
+      <li>&lt;mark&gt; → destaque</li>
+      <li>&lt;sup&gt; → texto elevado (ex: potência)</li>
+      <li>&lt;small&gt; → texto menor</li>
+      <li>&lt;hr&gt; → linha separadora</li>
+    </ul>
+    <h3>Tags de listas</h3>
+    <p>Listas organizam informações:</p>
+    <ul>
+      <li>&lt;ol&gt; → lista ordenada (numerada)</li>
+      <li>&lt;ul&gt; → lista não ordenada (com marcadores)</li>
+      <li>&lt;li&gt; → item da lista</li>
+    </ul>
+    <h3>Tags de links</h3>
+    <p>Os links conectam páginas e conteúdos.</p>
+    <p>&lt;a&gt; → cria um link</p>
+    <p><strong>Atributos importantes da tag &lt;a&gt;:</strong></p>
+    <p><strong>href</strong> → caminho do link</p>
+    <p><strong>target</strong> → onde o link será aberto?</p>
+    <ul>
+      <li>_blank → abre em nova aba</li>
+      <li>_self → abre na mesma aba</li>
+      <li>title → mostra uma dica ao passar o mouse sobre o link</li>
+    </ul>
+    <p>
+      <small
+        ><strong>Ancoragem:</strong> Permite navegar dentro da mesma página
+        usando id.</small
+      >
+    </p>
+
+    <hr />
+
+    <h1 id="conclusao">Conclusão</h1>
+    <p>
+      A tecnologia está presente em tudo ao nosso redor, e entender seus
+      fundamentos é abrir portas para novas possibilidades.
+    </p>
+    <blockquote>
+      “Todo mundo neste país deveria aprender a programar um computador, porque
+      isso ensina a pensar.” — Steve Jobs
+    </blockquote>
+    <p>
+      Ao aprender HTML e como a internet funciona, você não está apenas criando
+      páginas, mas desenvolvendo uma nova forma de pensar.
+    </p>
+  </body>
+</html>
